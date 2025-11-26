@@ -1,0 +1,4 @@
+vs code kullanıyorsun zaten ama yine de yaziiym dedim
+dosyayı vs code da açtıktan sonra
+giris.html ye sağ tık yapıp "open with live server" diyebilirsin
+eğer live server ı kurmadıysan, solda kutular emojisi olan extensions eklentilerden live server ı install et
